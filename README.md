@@ -6,7 +6,7 @@ ten: six AEC-1, four CTC-1.
 | Module | | Face |
 |---|---|---|
 | **AEC-1** | Echo Canceller (2026\|59) | FAR, TALK, 6 and 20 dB lamps; ADAPT, TAIL, SUPPRESS, KEY DLY; the output VU; RESET; IN |
-| **CTC-1** | Crosstalk Canceller (2026\|59) | the plan (speakers, head, near and crosstalk paths); SPKR, DIST, HEAD, DEPTH, LOW CUT; IN |
+| **CTC-1** | Crosstalk Canceller (2026\|59) | the plan (speakers, head, near and crosstalk paths, the ROOM badge); SPKR, DIST, HEAD, DEPTH, ROOM, LOW CUT; IN |
 
 **AEC-1.** Its program is a microphone, its KEY (the second receiver) the far end: what that room's loudspeaker plays.
 It learns the path from the speaker to the microphone and takes that echo out, leaving the talker in the room. A
@@ -21,6 +21,12 @@ feed upside down, as late and as dark (the head shadow) as the crosstalk that re
 The geometry sets the delay and the level: SPKR apart, DIST away, HEAD (the ears apart). The Python's recursive sum is run
 as a cross-coupled feedback loop, sample by sample; LOW CUT keeps the bass (where the ears hear alike) out of it, DEPTH
 scales it. Channels in pairs. Out flow `<source>.Transaural`.
+ROOM: every CTC-1 says which room its speakers are in, A … E, its badge in the room's colour (A red, B blue, C green,
+D pink, E amber, as Spatial Intercom's); it also keeps the five rooms' settings (simulation, reflections, shape, surface
+attenuation, shelves). It takes Spatial Intercom's per-user XTC settings as they are (centimetres). The library under it
+(`inserts/src/xtc.rs`: the geometry, the rooms, and Colin Fahy's Python rewritten in Rust, bit-exact) and the notes on
+both XTCs ([`inserts/reference/XTC.md`](https://github.com/WardBeckSystems/Ward-Beck-Plugin-Core/blob/main/inserts/reference/XTC.md))
+are in Plugin-Core.
 
 The DSP is Rust in [Ward-Beck-Plugin-Core](https://github.com/WardBeckSystems/Ward-Beck-Plugin-Core) `inserts/src/aec.rs`
 and `ctc.rs` (unit tests and golden files there), run by the

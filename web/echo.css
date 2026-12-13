@@ -6,3 +6,10 @@
 .ctc-plan .ctc-spk { fill: var(--ink-secondary, #94a3b8); }
 .ctc-plan .ctc-head { fill: none; stroke: var(--ink-primary, #f1f5f9); stroke-width: 0.9; }
 .ctc-plan .ctc-nose { fill: none; stroke: var(--ink-primary, #f1f5f9); stroke-width: 0.8; }
+/* CTC-1 ROOM badge: the room's colour, as Spatial Intercom's (A red, B blue, C green, D pink, E amber) */
+.ctc-plan .ctc-room-ink { fill: #fff; font: 700 4px/1 var(--font-sans, sans-serif); letter-spacing: 0.3px; text-anchor: middle; }
+.ctc-plan .ctc-room-A { fill: var(--accent-red, #e53935); }
+.ctc-plan .ctc-room-B { fill: var(--accent-blue, #1e88e5); }
+.ctc-plan .ctc-room-C { fill: var(--accent-green, #43a047); }
+.ctc-plan .ctc-room-D { fill: #d81b60; }
+.ctc-plan .ctc-room-E { fill: var(--accent-amber, #ffa000); }
