@@ -1,0 +1,8 @@
+/*! Copyright (c) 2016 Tony Kuzub, contributor and maintainer (i@like.audio). Licensed under the Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0). Ward-Beck Systems is a trademark (Ward-Beck.com - Ward-Beck.ca). */
+/* CTC-1: the plan of the speakers and the head, from above, on a dark window in the panel (theme tokens) */
+.ctc-plan { display: block; width: 100%; height: auto; background: var(--bg-deep, #0a0b0d); border-radius: 2px; }
+.ctc-plan .ctc-near { stroke: var(--ink-primary, #f1f5f9); stroke-width: 0.8; }
+.ctc-plan .ctc-cross { stroke: var(--accent-red, #ff3b30); stroke-width: 0.8; stroke-dasharray: 2 1.5; }
+.ctc-plan .ctc-spk { fill: var(--ink-secondary, #94a3b8); }
+.ctc-plan .ctc-head { fill: none; stroke: var(--ink-primary, #f1f5f9); stroke-width: 0.9; }
+.ctc-plan .ctc-nose { fill: none; stroke: var(--ink-primary, #f1f5f9); stroke-width: 0.8; }

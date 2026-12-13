@@ -1,0 +1,8 @@
+{
+  "views": [
+    {"view": "echo", "minModules": 10, "models": ["AEC-1", "CTC-1"]}
+  ],
+  "api": [
+    {"path": "/api/racks", "keys": ["modules", "racks"]}
+  ]
+}
