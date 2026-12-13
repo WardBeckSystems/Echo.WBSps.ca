@@ -10,25 +10,25 @@
  * and a second rack of ten (DSP Modules Audit 2026-12-13, 2026|59, XTM#120: "a second ECHO rack"):
  *
  *   M401F ×10 the feedback suppressor: a howl found and notched, one per PA zone, press room, wedge or talkback
- *             speaker (its face in its own repo, Feedback-Suppressor.WBSps.ca)
+ *             speaker. Its face is in its own repo (Feedback-Suppressor.WBSps.ca); a module repo may not import
+ *             another (tools/modular-check.mjs), so the shell (src/app.ts) hands its faces in as `more`.
  */
 
 import { InsertRack, type InsertFace } from '../../src/modules/insert-rack';
 import { AEC1 } from './AEC1';
 import { CTC1 } from './CTC1';
-import { M401F } from '../../Feedback-Suppressor.WBSps.ca/web/M401F';
 
 const at = (id: string, n: number) => (n === 1 ? id : `${id}.${n}`);
 export const ECHO_FACES: InsertFace[] = [
   ...[1, 2, 3, 4, 5, 6].map((n) => ({ ...AEC1, id: at('AEC-1', n) })),
   ...[1, 2, 3, 4].map((n) => ({ ...CTC1, id: at('CTC-1', n) })),
-  ...[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((n) => ({ ...M401F, id: at('M401F', n), rackBreak: n === 1 })),
 ];
 
 export class EchoView {
-  constructor(private el: HTMLElement) {}
+  /** `more`: the faces of the racks after the first (rack 2: the M401Fs), each list starting a rack. */
+  constructor(private el: HTMLElement, private more: InsertFace[] = []) {}
   build(): this {
-    new InsertRack(this.el, ECHO_FACES, 'ECHO').build();
+    new InsertRack(this.el, [...ECHO_FACES, ...this.more.map((f, i) => (i ? f : { ...f, rackBreak: true }))], 'ECHO').build();
     return this;
   }
 }
