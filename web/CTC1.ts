@@ -16,6 +16,7 @@
  */
 
 import type { InsertFace, Panel, Setting } from '../../src/modules/insert-rack';
+import { keyName } from '../../src/modules/insert-kit';
 
 const W = 55.49, L = 14, R = 41.5;
 
@@ -38,7 +39,8 @@ const PANEL: Panel = {
     { kind: 'led', label: 'cancelling', at: [W / 2, 48], colour: 'red', meter: 'active' },
     { kind: 'wire', from: [W / 2, 48], to: [W / 2, 34] },
     { kind: 'push', key: 'insert', label: 'IN (lit: cancelling)', at: [W / 2, 34], d: 9, colour: 'red' },
-    { kind: 'text', at: [W / 2 + 9, 30], s: 'IN', size: 2.4 },
+    // its short name letter over letter beside the key (user, 2026-12-13: every on key named as the M466's EQ / INS)
+    keyName('CTC', [W / 2, 34]),
   ],
 };
 
