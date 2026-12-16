@@ -1,6 +1,6 @@
 # Echo.WBSps.ca
 
-The ECHO rack of the Ward-Beck XTM (PROCESSING → ECHO): echo and crosstalk cancellers as inserts on any flow. A rack of
+The ECHO bucket of the Ward-Beck XTM (PROCESSING → ECHO): echo and crosstalk cancellers as inserts on any flow. A bucket of
 ten: six AEC-1, four CTC-1.
 
 | Module | | Face |
@@ -31,7 +31,7 @@ are in Plugin-Core.
 The DSP is Rust in [Ward-Beck-Plugin-Core](https://github.com/WardBeckSystems/Ward-Beck-Plugin-Core) `inserts/src/aec.rs`
 and `ctc.rs` (unit tests and golden files there), run by the
 [Ward-Beck Audio Tap](https://github.com/WardBeckSystems/Ward-Beck-Audio-Tap) (`apps/racks`, `/api/racks`). One file per
-module describes its face (`web/AEC1.ts`, `web/CTC1.ts`), the rack in `web/index.ts`; the XTM's
+module describes its face (`web/AEC1.ts`, `web/CTC1.ts`), the bucket in `web/index.ts`; the XTM's
 `src/modules/insert-rack.ts` draws and drives them.
 
 Test procedure and link check: [TEST.md](TEST.md).

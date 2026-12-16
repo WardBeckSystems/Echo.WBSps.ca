@@ -1,4 +1,4 @@
-# Test: ECHO rack
+# Test: ECHO bucket
 
 The AEC-1 echo cancellers and CTC-1 crosstalk cancellers as inserts.
 
