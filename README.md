@@ -31,6 +31,14 @@ saved settings still say `AEC-1` and `CTC-1` (a second copy is `AEC-1.2`).
 <img src="docs/bucket.png" alt="The whole bucket: ECHO in the XTM" width="100%">
 <!-- /made:bucket -->
 
+## Its board
+
+<!-- made:board -->
+Hold the model number M705E for 0.6 s: the board opens.
+
+<img src="docs/pcb.png" alt="The board: IN, GUIDE, CIRCUIT, SETTINGS, OUT" width="100%">
+<!-- /made:board -->
+
 ## How to use
 
 <!-- made:use -->
@@ -161,17 +169,17 @@ curl -s localhost:8467/api/racks -d '{"id":"AEC-1","on":false}'   # out: straigh
 
 | Path | Label | Kind | Range | Unit | Step |  |
 |---|---|---|---|---|---|---|
-| `racks/aec-1/on` | AEC-1 · IN | bool | true, false | – | – | get, set |
-| `racks/aec-1/insert` | AEC-1 · INSERT | bool | true, false | – | – | get, set |
-| `racks/aec-1/adapt` | AEC-1 · ADAPT | number | 0 … 100 | % | 1 | get, set |
-| `racks/aec-1/tail_ms` | AEC-1 · TAIL | number | 20 … 1000 | ms | 1 | get, set |
-| `racks/aec-1/suppress_db` | AEC-1 · SUPPRESS | number | 0 … 40 | dB | 0.5 | get, set |
-| `racks/aec-1/key_ms` | AEC-1 · KEY DELAY | number | 0 … 1000 | ms | 1 | get, set |
-| `racks/aec-1/reset` | AEC-1 · RESET | action | – | – | – | fire |
-| `racks/aec-1/pre_gain_db` | AEC-1 · PRE GAIN | number | −20 … 40 | dB | 0.5 | get, set |
-| `racks/aec-1/pre_drive` | AEC-1 · PRE DRIVE | number | 0 … 100 | % | 1 | get, set |
-| `racks/aec-1/out_drive` | AEC-1 · OUT DRIVE | number | 0 … 100 | % | 1 | get, set |
-| `racks/aec-1/out_db` | AEC-1 · OUT | number | −20 … 20 | dB | 0.5 | get, set |
+| `racks/aec-1/on` | M705E · IN | bool | true, false | – | – | get, set |
+| `racks/aec-1/insert` | M705E · INSERT | bool | true, false | – | – | get, set |
+| `racks/aec-1/adapt` | M705E · ADAPT | number | 0 … 100 | % | 1 | get, set |
+| `racks/aec-1/tail_ms` | M705E · TAIL | number | 20 … 500 | ms | 1 | get, set |
+| `racks/aec-1/suppress_db` | M705E · SUPPRESS | number | 0 … 40 | dB | 0.5 | get, set |
+| `racks/aec-1/key_ms` | M705E · KEY DELAY | number | 0 … 1000 | ms | 1 | get, set |
+| `racks/aec-1/reset` | M705E · RESET | action | – | – | – | fire |
+| `racks/aec-1/pre_gain_db` | M705E · PRE GAIN | number | −20 … 40 | dB | 0.5 | get, set |
+| `racks/aec-1/pre_drive` | M705E · PRE DRIVE | number | 0 … 100 | % | 1 | get, set |
+| `racks/aec-1/out_drive` | M705E · OUT DRIVE | number | 0 … 100 | % | 1 | get, set |
+| `racks/aec-1/out_db` | M705E · OUT | number | −20 … 20 | dB | 0.5 | get, set |
 
 </details>
 
@@ -180,18 +188,18 @@ curl -s localhost:8467/api/racks -d '{"id":"AEC-1","on":false}'   # out: straigh
 
 | Path | Label | Kind | Range | Unit | Step |  |
 |---|---|---|---|---|---|---|
-| `racks/ctc-1/on` | CTC-1 · IN | bool | true, false | – | – | get, set |
-| `racks/ctc-1/insert` | CTC-1 · INSERT | bool | true, false | – | – | get, set |
-| `racks/ctc-1/room` | CTC-1 · ROOM | enum | A, B, C, D, E | – | – | get, set |
-| `racks/ctc-1/spkr_m` | CTC-1 · SPKR | number | 0.1 … 5 | m | 0.01 | get, set |
-| `racks/ctc-1/dist_m` | CTC-1 · DIST | number | 0.2 … 5 | m | 0.01 | get, set |
-| `racks/ctc-1/head_m` | CTC-1 · HEAD | number | 0.12 … 0.3 | m | 0.005 | get, set |
-| `racks/ctc-1/depth` | CTC-1 · DEPTH | number | 0 … 100 | % | 1 | get, set |
-| `racks/ctc-1/low_hz` | CTC-1 · LOW CUT | number | 20 … 1000 | Hz | 1 | get, set |
-| `racks/ctc-1/pre_gain_db` | CTC-1 · PRE GAIN | number | −20 … 40 | dB | 0.5 | get, set |
-| `racks/ctc-1/pre_drive` | CTC-1 · PRE DRIVE | number | 0 … 100 | % | 1 | get, set |
-| `racks/ctc-1/out_drive` | CTC-1 · OUT DRIVE | number | 0 … 100 | % | 1 | get, set |
-| `racks/ctc-1/out_db` | CTC-1 · OUT | number | −20 … 20 | dB | 0.5 | get, set |
+| `racks/ctc-1/on` | M705C · IN | bool | true, false | – | – | get, set |
+| `racks/ctc-1/insert` | M705C · INSERT | bool | true, false | – | – | get, set |
+| `racks/ctc-1/room` | M705C · ROOM | enum | A, B, C, D, E | – | – | get, set |
+| `racks/ctc-1/spkr_m` | M705C · SPKR | number | 0.1 … 5 | m | 0.01 | get, set |
+| `racks/ctc-1/dist_m` | M705C · DIST | number | 0.2 … 5 | m | 0.01 | get, set |
+| `racks/ctc-1/head_m` | M705C · HEAD | number | 0.12 … 0.3 | m | 0.005 | get, set |
+| `racks/ctc-1/depth` | M705C · DEPTH | number | 0 … 100 | % | 1 | get, set |
+| `racks/ctc-1/low_hz` | M705C · LOW CUT | number | 20 … 1000 | Hz | 1 | get, set |
+| `racks/ctc-1/pre_gain_db` | M705C · PRE GAIN | number | −20 … 40 | dB | 0.5 | get, set |
+| `racks/ctc-1/pre_drive` | M705C · PRE DRIVE | number | 0 … 100 | % | 1 | get, set |
+| `racks/ctc-1/out_drive` | M705C · OUT DRIVE | number | 0 … 100 | % | 1 | get, set |
+| `racks/ctc-1/out_db` | M705C · OUT | number | −20 … 20 | dB | 0.5 | get, set |
 
 </details>
 
