@@ -3,54 +3,46 @@
   "modules": [
     {
       "model": "M705E",
-      "keys": 3,
+      "keys": 2,
       "lit": [
-        2
+        1
       ],
       "dm": []
     },
     {
       "model": "M705E",
-      "keys": 3,
+      "keys": 2,
       "lit": [
-        2
+        1
       ],
       "dm": []
     },
     {
       "model": "M705E",
-      "keys": 3,
+      "keys": 2,
       "lit": [
-        2
+        1
       ],
       "dm": []
     },
     {
       "model": "M705E",
-      "keys": 3,
+      "keys": 2,
       "lit": [
-        2
+        1
       ],
       "dm": []
     },
     {
       "model": "M705E",
-      "keys": 3,
+      "keys": 2,
       "lit": [
-        2
+        1
       ],
       "dm": []
     },
     {
       "model": "M705E",
-      "keys": 3,
-      "lit": [
-        2
-      ],
-      "dm": []
-    },
-    {
-      "model": "M705C",
       "keys": 2,
       "lit": [
         1
@@ -59,25 +51,33 @@
     },
     {
       "model": "M705C",
-      "keys": 2,
+      "keys": 1,
       "lit": [
-        1
+        0
       ],
       "dm": []
     },
     {
       "model": "M705C",
-      "keys": 2,
+      "keys": 1,
       "lit": [
-        1
+        0
       ],
       "dm": []
     },
     {
       "model": "M705C",
-      "keys": 2,
+      "keys": 1,
       "lit": [
-        1
+        0
+      ],
+      "dm": []
+    },
+    {
+      "model": "M705C",
+      "keys": 1,
+      "lit": [
+        0
       ],
       "dm": []
     }
