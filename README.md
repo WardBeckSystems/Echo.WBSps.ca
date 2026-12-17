@@ -113,7 +113,7 @@ distances: the plan on the face follows SPKR, DIST and HEAD. Sit in the middle: 
 | CTC-1 | in | any MXL flow (RECEIVER) | 1 … 64 | the rate of the flow |
 | CTC-1 | out | `wbs-rack-ctc-1`, named `<source>.Transaural` | as the input | as the input |
 
-Control by a protocol: each line of [Parameters](#parameters) has the same path in NMOS IS-12, NMOS IS-07 (a tally), Ember+ and SMPTE ST 2138. By RPC, `racks/aec-1/adapt` is `GetRacksAec1Adapt` and `SetRacksAec1Adapt`.
+Control by a protocol: each line of [Parameters](#parameters) has the same path in NMOS IS-12, NMOS IS-07 (a tally), Ember+ and SMPTE ST 2138. By RPC, `racks/aec-1/adapt` is `GetRacksAec1Adapt` and `SetRacksAec1Adapt`; by OSC, the address `/racks/aec-1/adapt`.
 <!-- /made:io -->
 
 ## API
