@@ -11,9 +11,9 @@
       "engine": { "plugin": "racks", "device": "AEC-1.*" },
       "io": { "in": "audio", "out": "audio" },
       "guide": [
-        "PUSH the bottom screw to open RECEIVER.",
-        "PICK the microphone at RECEIVER.",
-        "PICK the loudspeaker's flow at KEY.",
+        "PUSH the bottom screw. PICK the microphone.",
+        "PICK the loudspeaker's flow at KEY, below it.",
+        "PUSH the screw again to close it.",
         "TURN TAIL up for a big room.",
         "WATCH FAR light when the far end plays.",
         "WATCH 6, then 20 light: the echo falls."
@@ -30,11 +30,12 @@
       "engine": { "plugin": "racks", "device": "CTC-1.*" },
       "io": { "in": "audio", "out": "audio" },
       "guide": [
-        "PUSH the bottom screw to open RECEIVER.",
-        "PICK a stereo source at RECEIVER.",
+        "PUSH the bottom screw. PICK a stereo source.",
+        "PUSH the screw again to close it.",
         "TURN SPKR to the distance between the speakers.",
         "TURN DIST to your distance from them.",
         "TURN DEPTH up to cancel more crosstalk.",
+        "PICK the .Transaural flow at the loudspeakers' input.",
         "LISTEN: the sound goes wider than the speakers."
       ]
     }

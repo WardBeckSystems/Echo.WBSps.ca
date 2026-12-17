@@ -46,21 +46,22 @@ Open the XTM at [#echo](https://xtm.wbsps.ca/#echo). The [Ward-Beck Audio Tap](h
 
 **M705E Echo Canceller**
 
-1. PUSH the bottom screw to open RECEIVER.
-2. PICK the microphone at RECEIVER.
-3. PICK the loudspeaker's flow at KEY.
+1. PUSH the bottom screw. PICK the microphone.
+2. PICK the loudspeaker's flow at KEY, below it.
+3. PUSH the screw again to close it.
 4. TURN TAIL up for a big room.
 5. WATCH FAR light when the far end plays.
 6. WATCH 6, then 20 light: the echo falls.
 
 **M705C Crosstalk Canceller**
 
-1. PUSH the bottom screw to open RECEIVER.
-2. PICK a stereo source at RECEIVER.
+1. PUSH the bottom screw. PICK a stereo source.
+2. PUSH the screw again to close it.
 3. TURN SPKR to the distance between the speakers.
 4. TURN DIST to your distance from them.
 5. TURN DEPTH up to cancel more crosstalk.
-6. LISTEN: the sound goes wider than the speakers.
+6. PICK the .Transaural flow at the loudspeakers' input.
+7. LISTEN: the sound goes wider than the speakers.
 <!-- /made:use -->
 
 **M705E.** Put it on the microphone, before the microphone goes to the far end. Give its KEY the same feed that the loudspeaker plays.
