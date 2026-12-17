@@ -301,7 +301,8 @@ In `Cargo.toml`:
 
 ```toml
 [dependencies]
-wbs-inserts = { git = "https://github.com/WardBeckSystems/Ward-Beck-Plugin-Core" }, serde_json = "1"
+wbs-inserts = { git = "https://github.com/WardBeckSystems/Ward-Beck-Plugin-Core" }
+serde_json = "1"
 ```
 
 The example [docs/example.rs](docs/example.rs):
