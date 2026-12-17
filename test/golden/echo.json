@@ -2,7 +2,7 @@
   "view": "echo",
   "modules": [
     {
-      "model": "AEC-1",
+      "model": "M705E",
       "keys": 3,
       "lit": [
         2
@@ -10,7 +10,7 @@
       "dm": []
     },
     {
-      "model": "AEC-1",
+      "model": "M705E",
       "keys": 3,
       "lit": [
         2
@@ -18,7 +18,7 @@
       "dm": []
     },
     {
-      "model": "AEC-1",
+      "model": "M705E",
       "keys": 3,
       "lit": [
         2
@@ -26,7 +26,7 @@
       "dm": []
     },
     {
-      "model": "AEC-1",
+      "model": "M705E",
       "keys": 3,
       "lit": [
         2
@@ -34,7 +34,7 @@
       "dm": []
     },
     {
-      "model": "AEC-1",
+      "model": "M705E",
       "keys": 3,
       "lit": [
         2
@@ -42,7 +42,7 @@
       "dm": []
     },
     {
-      "model": "AEC-1",
+      "model": "M705E",
       "keys": 3,
       "lit": [
         2
@@ -50,7 +50,7 @@
       "dm": []
     },
     {
-      "model": "CTC-1",
+      "model": "M705C",
       "keys": 2,
       "lit": [
         1
@@ -58,7 +58,7 @@
       "dm": []
     },
     {
-      "model": "CTC-1",
+      "model": "M705C",
       "keys": 2,
       "lit": [
         1
@@ -66,7 +66,7 @@
       "dm": []
     },
     {
-      "model": "CTC-1",
+      "model": "M705C",
       "keys": 2,
       "lit": [
         1
@@ -74,7 +74,7 @@
       "dm": []
     },
     {
-      "model": "CTC-1",
+      "model": "M705C",
       "keys": 2,
       "lit": [
         1

@@ -1,0 +1,42 @@
+{
+  "modules": [
+    {
+      "model": "M705E",
+      "name": "Echo Canceller",
+      "does": "TAKES THE ROOM'S ECHO OUT OF A MICROPHONE",
+      "view": "echo",
+      "archive": null,
+      "from": "M705",
+      "core": { "repo": "WardBeckSystems/Ward-Beck-Plugin-Core", "path": "inserts/src", "crate": "wbs-inserts" },
+      "engine": { "plugin": "racks", "device": "AEC-1.*" },
+      "io": { "in": "audio", "out": "audio" },
+      "guide": [
+        "PUSH the bottom screw to open RECEIVER.",
+        "PICK the microphone at RECEIVER.",
+        "PICK the loudspeaker's flow at KEY.",
+        "TURN TAIL up for a big room.",
+        "WATCH FAR light when the far end plays.",
+        "WATCH 6, then 20 light: the echo falls."
+      ]
+    },
+    {
+      "model": "M705C",
+      "name": "Crosstalk Canceller",
+      "does": "LOUDSPEAKERS THAT PLAY AS HEADPHONES DO",
+      "view": "echo",
+      "archive": null,
+      "from": "M705",
+      "core": { "repo": "WardBeckSystems/Ward-Beck-Plugin-Core", "path": "inserts/src", "crate": "wbs-inserts" },
+      "engine": { "plugin": "racks", "device": "CTC-1.*" },
+      "io": { "in": "audio", "out": "audio" },
+      "guide": [
+        "PUSH the bottom screw to open RECEIVER.",
+        "PICK a stereo source at RECEIVER.",
+        "TURN SPKR to the distance between the speakers.",
+        "TURN DIST to your distance from them.",
+        "TURN DEPTH up to cancel more crosstalk.",
+        "LISTEN: the sound goes wider than the speakers."
+      ]
+    }
+  ]
+}

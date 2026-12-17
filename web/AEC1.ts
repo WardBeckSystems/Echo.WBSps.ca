@@ -1,6 +1,7 @@
 /*! Copyright (c) 2016 Tony Kuzub, contributor and maintainer (i@like.audio). Licensed under the Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0). Ward-Beck Systems is a trademark (Ward-Beck.com - Ward-Beck.ca). */
 /**
- * AEC-1, the echo canceller (user, 2026-12-12: "i would like an echo cancelation … these should be in the process
+ * M705E, the echo canceller (was AEC-1, which stays the id of its DSP; numbered in the family of the M705
+ * Hybrid Network; user, 2026-12-12: "i would like an echo cancelation … these should be in the process
  * rack"). Its program is a microphone, its KEY the far end (what that room's loudspeaker plays); it learns the room's
  * path from the speaker to the microphone and takes that echo away (Ward-Beck-Plugin-Core inserts/src/aec.rs).
  *
@@ -50,7 +51,7 @@ const PANEL: Panel = {
 };
 
 export const AEC1: InsertFace = {
-  id: 'AEC-1', label: 'Echo Canceller', groups: [], panel: PANEL, keyed: true,
+  id: 'AEC-1', model: 'M705E', label: 'Echo Canceller', groups: [], panel: PANEL, keyed: true,
   // the VU off the output (0 VU = −20 dBFS, as the M466S's)
   meters: (live) => (live ? { ...live.meters, vu: Math.max(-120, ...(live.out_dbfs ?? [])) + 20 } : {}),
 };

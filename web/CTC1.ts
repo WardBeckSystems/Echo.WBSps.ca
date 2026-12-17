@@ -1,6 +1,6 @@
 /*! Copyright (c) 2016 Tony Kuzub, contributor and maintainer (i@like.audio). Licensed under the Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0). Ward-Beck Systems is a trademark (Ward-Beck.com - Ward-Beck.ca). */
 /**
- * CTC-1, the crosstalk canceller (user, 2026-12-12, after github.com/Curly-Mo/crosstalk_cancellation): a pair of
+ * M705C, the crosstalk canceller (was CTC-1, which stays the id of its DSP and its flows; user, 2026-12-12, after github.com/Curly-Mo/crosstalk_cancellation): a pair of
  * loudspeakers made to play as headphones do. Each speaker's sound also reaches the far ear, late and darker; the CTC
  * sends each speaker the other's feed upside down, as late and as dark, and the two meet at the far ear and cancel
  * (Ward-Beck-Plugin-Core inserts/src/ctc.rs). Channels in pairs: 1/2, 3/4 …
@@ -66,6 +66,6 @@ function plan(s: Record<string, Setting>): string {
 }
 
 export const CTC1: InsertFace = {
-  id: 'CTC-1', label: 'Crosstalk Canceller', groups: [], panel: PANEL,
+  id: 'CTC-1', model: 'M705C', label: 'Crosstalk Canceller', groups: [], panel: PANEL,
   html: (s) => ({ plan: plan(s) }),
 };

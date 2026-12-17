@@ -2,10 +2,10 @@
 /**
  * The ECHO rack (PROCESSING; user, 2026-12-12: "i would like an echo cancelation … these should be in the process
  * rack"): echo and crosstalk cancellers as inserts on any flow, their DSP in Ward-Beck-Plugin-Core/inserts (aec.rs,
- * ctc.rs) run by the Audio Tap (/api/racks). One rack of ten:
+ * ctc.rs) run by the Audio Tap (/api/racks). One rack of ten (the ids of the DSP stay AEC-1 and CTC-1):
  *
- *   AEC-1 ×6  the echo canceller: a microphone in, its KEY the far end, the room's echo of the far end taken out
- *   CTC-1 ×4  the crosstalk canceller: a pair of loudspeakers made to play binaural as headphones do
+ *   M705E ×6  the echo canceller: a microphone in, its KEY the far end, the room's echo of the far end taken out
+ *   M705C ×4  the crosstalk canceller: a pair of loudspeakers made to play binaural as headphones do
  *
  * and a second rack of ten (DSP Modules Audit 2026-12-13, 2026|59, XTM#120: "a second ECHO rack"):
  *

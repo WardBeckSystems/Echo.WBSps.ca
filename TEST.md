@@ -1,6 +1,6 @@
 # Test: ECHO bucket
 
-The AEC-1 echo cancellers and CTC-1 crosstalk cancellers as inserts.
+The M705E echo cancellers and M705C crosstalk cancellers as inserts (the ids of their DSP: AEC-1 and CTC-1).
 
 ## Automated
 
@@ -15,15 +15,15 @@ node tools/module-test.mjs Echo.WBSps.ca
 ```
 
 It runs what [test/module-test.json](test/module-test.json) lists: links, the XTM opened headless on PROCESSING → ECHO
-(at least 10 modules, AEC-1 and CTC-1 shown, nothing spilling out of a module), and `/api/racks` when the Tap answers.
+(at least 10 modules, M705E and M705C shown, nothing spilling out of a module), and `/api/racks` when the Tap answers.
 
 ## By hand
 
 Start the Audio Tap (`http://localhost:8467`) and open the XTM, PROCESSING → ECHO.
 
-1. On an AEC-1 pick a microphone's flow on the RECEIVER and the far end (what its loudspeaker plays) on KEY.
+1. On an M705E pick a microphone's flow on the RECEIVER and the far end (what its loudspeaker plays) on KEY.
 2. Play the far end alone: FAR lights, then 6 and 20 as it learns; the microphone's echo falls in the OUT bars.
 3. Talk into the microphone over it: TALK lights, the voice comes through.
 4. RESET: the 6 / 20 lamps go out and it learns again. TAIL longer for a bigger room; KEY DLY when the KEY is early.
-5. On a CTC-1 pick a stereo binaural flow; set SPKR, DIST, HEAD to the speakers and the listener: the plan follows.
+5. On an M705C pick a stereo binaural flow; set SPKR, DIST, HEAD to the speakers and the listener: the plan follows.
    Listen on the speakers from the sweet spot: sound outside the speakers. DEPTH 0: plain stereo.
