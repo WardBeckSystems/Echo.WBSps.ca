@@ -62,7 +62,7 @@ Open the XTM at [#echo](https://xtm.wbsps.ca/#echo). The [Ward-Beck Audio Tap](h
 4. TURN SPKR to the distance between the speakers.
 5. TURN DIST to your distance from them.
 6. TURN DEPTH up to cancel more crosstalk.
-7. LISTEN to .Transaural on the loudspeakers: wider.
+7. LISTEN to .Transaural at an M470W: wider.
 <!-- /made:use -->
 
 **M705E.** Put it on the microphone, before the microphone goes to the far end. Give its KEY the same feed that the loudspeaker plays.
